@@ -12,10 +12,10 @@ Files:
 IMPORTANT DEPLOYMENT STEPS
 1. Create a Cloudflare D1 database named autotek-bookings.
 2. Run schema.sql against that D1 database.
-3. Copy the database ID into wrangler.toml, replacing the placeholder.
+3. The supplied wrangler.toml is already populated with the D1 database ID created for AutoTek.
 4. In Cloudflare Pages project settings, bind D1 database as DB (production and preview if used).
 5. Add an encrypted Pages secret named ADMIN_TOKEN with a long random value. Do not commit this value to GitHub.
-6. Connect the GitHub repository to Cloudflare Pages. Set build command to blank/no build and output directory to / (root).
+6. Create/connect a Cloudflare Pages project from the GitHub repository (not a Workers project). Use no build command and set the build output directory to the repository root (.). Do not use `npx wrangler deploy` or `npx wrangler pages deploy` in the Git-integrated Pages build screen.
 7. Add www.autoteknewcastle.co.uk as a custom domain in Pages. Ensure DNS is managed by Cloudflare and follow the domain activation instructions.
 
 Booking requests are NOT confirmed automatically. The site tells customers AutoTek will contact them to confirm. The admin page requires the ADMIN_TOKEN secret and lists up to 200 recent requests. It does not currently send email or SMS notifications, and it does not provide status editing.
