@@ -5,4 +5,4 @@ compatibility_date = "2026-12-19"
 [[d1_databases]]
 binding = "DB"
 database_name = "autotek-bookings"
-database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
+database_id = "c9632703-989b-4e7f-96a8-cb1f530156bb"
