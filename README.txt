@@ -21,3 +21,5 @@ IMPORTANT DEPLOYMENT STEPS
 Booking requests are NOT confirmed automatically. The site tells customers AutoTek will contact them to confirm. The admin page requires the ADMIN_TOKEN secret and lists up to 200 recent requests. It does not currently send email or SMS notifications, and it does not provide status editing.
 
 Before going live, test a booking end-to-end and verify it appears in /admin.html. Protect the admin page with Cloudflare Access as an additional security layer if possible. Do not publish the ADMIN_TOKEN in source files or share it with customers.
+
+Website updated – appointment booking temporarily removed
